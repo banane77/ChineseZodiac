@@ -1,0 +1,1 @@
+The active display now uses larger digits and places the date and weekday above the pig’s back. Extra spacing within the hours and minutes keeps neighboring digits distinct, especially the two zeros on the hour. Both themes use the updated layout.
